@@ -13,13 +13,15 @@ composition:
 ---
 # Overview
 
-Anthropological and human remains collections document the history and diversity of the human species. They usually comprise human and non-human primate skeletal remains, fossils, mummies, anatomical casts, hair and skin samples, and associated scientific documentation. These collections are part of a scientific tradition that developed during the nineteenth century, when biological anthropology emerged as a distinct field of research. This discipline studies human evolution, biological diversity, adaptation, and the variations observed among past and present human populations.
+Anthropological and human remains collections document the history and diversity of the human species. They usually comprise human and non-human primate skeletal remains, fossils, mummies, anatomical casts, hair and skin samples, and associated scientific documentation. Wet specimens illustrating embryology (prenatal development) or teratology (congenital malformations) can be preserved.
+
+These collections are part of a scientific tradition that developed during the nineteenth century, when biological anthropology emerged as a distinct field of research. This discipline studies human evolution, biological diversity, adaptation, and the variations observed among past and present human populations.
 
 # In Switzerland
 
 Collections containing human remains are subject to specific ethical and legal requirements (see below for more details). Therefore, their data are not made publicly accessible through SwissNatColl. Nevertheless, they remain available for internal collection management, scientific research purposes, and the long-term preservation of information.
 <br>
-Further information on specific anthropological a human remains collections can however be found upon request in the links below:
+Further information on specific anthropological a human remains collections can be found upon request in the links below:
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
 
