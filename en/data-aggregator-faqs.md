@@ -97,13 +97,13 @@ The DAGI's available attributes are based mainly on the Darwin Core terms but th
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>materialSampleID</em></td>
-      <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH unique ID for a specimen</em><br>(is published on GBIF.org)</td>
-      <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH12345678</em></td>
+      <td style="border: 1px solid black; padding: 5px;">GBIFCH unique ID for a specimen<br>(is published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;">GBIFCH12345678</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>gbifCHID</em></td>
-      <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH unique ID for a specimen</em><br>(not published on GBIF.org)</td>
-      <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH12345678</em></td>
+      <td style="border: 1px solid black; padding: 5px;">GBIFCH unique ID for a specimen<br>(not published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;">GBIFCH12345678</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>decimalLatitude</em></td>
