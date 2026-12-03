@@ -97,7 +97,7 @@ The DAGI's available attributes are based mainly on the Darwin Core terms but th
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>materialSampleID</em></td>
-      <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH unique ID for a specimen</em><br>(can be published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH unique ID for a specimen</em><br>(is published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH12345678</em></td>
     </tr>
     <tr>
@@ -106,8 +106,18 @@ The DAGI's available attributes are based mainly on the Darwin Core terms but th
       <td style="border: 1px solid black; padding: 5px;"><em>GBIFCH12345678</em></td>
     </tr>
     <tr>
+      <td style="border: 1px solid black; padding: 5px;"><em>decimalLatitude</em></td>
+      <td style="border: 1px solid black; padding: 5px;">Latitude coordinate in WGS84 format<br>(is published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;">2598633.94</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid black; padding: 5px;"><em>decimalLongitude</em></td>
+      <td style="border: 1px solid black; padding: 5px;">Longitude coordinate in WGS84 format<br>(is published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;">1200386.85</td>
+    </tr>
+    <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv95_E</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903+/LV95 format <br> <em>(always starts with a "2")</em></td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903+/LV95 format <br> <em>(always starts with a "2")</em><br>(not published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;">2598633.94</td>
     </tr>
     <tr>
