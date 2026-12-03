@@ -86,6 +86,11 @@ The DAGI's available attributes are based mainly on the Darwin Core terms but th
       <td style="border: 1px solid black; padding: 5px;">G12345678</td>
     </tr>
     <tr>
+      <td style="border: 1px solid black; padding: 5px;"><em>occurrenceID</em></td>
+      <td style="border: 1px solid black; padding: 5px;">Value automatically copied from the <em>catalogNumber</em> by DAGI if not imported<br>⚠️this is the unique identifier used by GBIF. It must not change after the first publication or else the ingestion on GBIF won't happen.</td>
+      <td style="border: 1px solid black; padding: 5px;">G12345678</td>
+    </tr>
+    <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>organismID</em></td>
       <td style="border: 1px solid black; padding: 5px;">Info Species data center unique ID for a specimen</td>
       <td style="border: 1px solid black; padding: 5px;">NISM-BRYO-123456</td>
@@ -107,22 +112,22 @@ The DAGI's available attributes are based mainly on the Darwin Core terms but th
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv95_N</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903+/LV95 format <br> _(always starts with a "1")_</td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903+/LV95 format <br> _(always starts with a "1")_<br>(not published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;">1200386.85</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv03_E</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903/LV03 format <br> _(always bigger than the latitude coordinate)_</td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903/LV03 format <br> _(always bigger than the latitude coordinate)_<br>(not published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;">657499.41</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv03_N</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903/LV03 format <br> _(always smaller than the longitude coordinate)_</td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903/LV03 format <br> _(always smaller than the longitude coordinate)_<br>(not published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;">191750.14</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>associatedMedia</em></td>
-      <td style="border: 1px solid black; padding: 5px;"><em>empty</em> OR the URL to a public deposit of your specimen image</td>
+      <td style="border: 1px solid black; padding: 5px;">URL to a public deposit of your specimen image (either yours or the DAGI Media Store (image upload))</td>
       <td style="border: 1px solid black; width: 30%; padding: 5px; word-wrap: break-word; overflow-wrap: break-word; white-space: normal;"><a href="https://www.digitalis.uzh.ch/media/specimen/293/Z-000293332.jpg" target="_blank">https://www.digitalis.uzh.ch/media/specimen/293/Z-000293332.jpg</a></td>
     </tr>
   </table>
