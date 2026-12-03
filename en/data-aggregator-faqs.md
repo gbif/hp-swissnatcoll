@@ -107,22 +107,22 @@ The DAGI's available attributes are based mainly on the Darwin Core terms but th
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv95_E</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903+/LV95 format <br> _(always starts with a "2")_</td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903+/LV95 format <br> <em>(always starts with a "2")</em></td>
       <td style="border: 1px solid black; padding: 5px;">2598633.94</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv95_N</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903+/LV95 format <br> _(always starts with a "1")_<br>(not published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903+/LV95 format <br> <em>(always starts with a "1")</em><br>(not published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;">1200386.85</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv03_E</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903/LV03 format <br> _(always bigger than the latitude coordinate)_<br>(not published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss longitude coordinate in CH1903/LV03 format <br> <em>(always bigger than the latitude coordinate)</em><br>(not published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;">657499.41</td>
     </tr>
     <tr>
       <td style="border: 1px solid black; padding: 5px;"><em>swissCoordinatesLv03_N</em></td>
-      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903/LV03 format <br> _(always smaller than the longitude coordinate)_<br>(not published on GBIF.org)</td>
+      <td style="border: 1px solid black; padding: 5px;">Swiss latitude coordinate in CH1903/LV03 format <br> <em>(always smaller than the longitude coordinate)</em><br>(not published on GBIF.org)</td>
       <td style="border: 1px solid black; padding: 5px;">191750.14</td>
     </tr>
     <tr>
