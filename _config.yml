@@ -93,7 +93,7 @@ exclude:
   - .LICENSE
   - .netlify.toml
   - .README.md
-  - */README.md
+  - "*/README.md"
   - README.md
 
 permalink: pretty # will strip extensions like .html from urls
