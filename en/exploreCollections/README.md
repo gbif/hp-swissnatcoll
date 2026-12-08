@@ -1,4 +1,4 @@
-# en/exploreDisciplines/ — "Explore Collections"
+# en/exploreCollections/ — "Explore Collections"
 
 _Last updated: 2026-12-03_
 
