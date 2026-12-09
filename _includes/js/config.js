@@ -14,6 +14,8 @@ if (primaryColor) {
 
 var siteConfig = {
   "version": 3,
+  defaultChecklistKey: '7ddf754f-d193-4cc9-b351-99906754a03b', // Catalogue of Life
+  availableChecklistKeys: ['7ddf754f-d193-4cc9-b351-99906754a03b'], // the classification shown on occurrence pages
   "pages": [
     {
       "id": "occurrenceSearch",
