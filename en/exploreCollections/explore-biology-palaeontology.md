@@ -24,7 +24,7 @@ Swiss institutions hold nearly 60 million biological and palaeontological specim
 Explore specimens across four domains:
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; max-width: 800px; margin: auto;">
-    <a href="/specimen/search?view=table&taxonKey=1" style="text-decoration: none;" target="_blank">
+    <a href="/specimen/search?view=table&taxonKey=N" style="text-decoration: none;" target="_blank">
       <button style="padding: 10px 20px; font-size: 24px; border: 2px solid white; border-radius: 4px; background-color: transparent; color: #333; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 6px;"
               onmouseover="this.style.color='{{ site.data.colors.siteColor.background }}';"
               onmouseout="this.style.color='#333';">
@@ -32,7 +32,7 @@ Explore specimens across four domains:
         Zoology
       </button>
     </a>
-    <a href="/specimen/search?view=table&taxonKey=6" style="text-decoration: none;" target="_blank">
+    <a href="/specimen/search?view=table&taxonKey=P" style="text-decoration: none;" target="_blank">
       <button style="padding: 10px 40px; font-size: 24px; border: 2px solid white; border-radius: 4px; background-color: transparent; color: #333; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 6px;"
               onmouseover="this.style.color='{{ site.data.colors.siteColor.background }}';"
               onmouseout="this.style.color='#333';">
@@ -40,7 +40,7 @@ Explore specimens across four domains:
         Botany
       </button>
     </a>
-    <a href="/specimen/search?view=table&taxonKey=5" style="text-decoration: none;" target="_blank">
+    <a href="/specimen/search?view=table&taxonKey=F" style="text-decoration: none;" target="_blank">
       <button style="padding: 10px 40px; font-size: 24px; border: 2px solid white; border-radius: 4px; background-color: transparent; color: #333; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 6px;"
               onmouseover="this.style.color='{{ site.data.colors.siteColor.background }}';"
               onmouseout="this.style.color='#333';">
